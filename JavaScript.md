@@ -59,5 +59,5 @@ console.log(input.value);                             // value - вытягив�
 ##  Интерполяция - означает то, что мы можем вставлять прямо внутри строки, значение переменной.
 Пример: 
 ```js
-const category = 'toys';   //
-console.log(`https://someurl.come/${category}/5`);   //
+const category = 'toys';  
+console.log(`https://someurl.come/${category}/5`);  
